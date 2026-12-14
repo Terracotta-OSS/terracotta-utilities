@@ -168,6 +168,7 @@ tasks {
         exclude("build/**")     // Avoid implicit dependency error on task outputs
         exclude("target/**")
         exclude("build.gradle.kts")
+        exclude("README.md")
     }
 
     // CopySpec common to executable and sources Jars
